@@ -1,0 +1,13 @@
+streamcatcher_id  = 53 # streamcatcher badge
+reward_id         = 54 # where to deposit the reward
+reward_amount     = 1
+name              = "streamcatcher"
+collection_id     = 1
+
+[[interactions]]
+name              = "sc_click"
+event             = "CardAttributeInteracted"
+collection_id     = 1
+attribute_id      = "!streamcatcher_id"
+module            = "streamcatcher.streamcatcher"
+function          = "interact()"

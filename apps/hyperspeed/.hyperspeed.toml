@@ -1,0 +1,9 @@
+attribute_id = 42
+community_name = "ethercards"
+collection_id = 1
+
+[[loops]]
+name = "hyperspeed loop"
+collection_id = 1
+repeat = 10
+module = "hyperspeed.hyperspeed"

@@ -1,0 +1,8 @@
+attribute_id = 55
+collection_id = 1
+
+[[loops]]
+name = "grdfibo loop"
+collection_id = 1
+repeat = 11
+module = "grdfibo.grdfibo"

@@ -1,0 +1,5 @@
+[[loops]]
+module = "glx.scheduler"
+repeat = 60
+name = "scheduler loop"
+
